@@ -3,7 +3,7 @@ Welcome to the match-a-pet wiki!
 
 
 
-![High Level Context Analysis Diagram](https://github.com/gcivil-nyu-org/match-a-pet/blob/develop/Assignment%203%20-%20User%20Story%20for%20Register%20Epic.png)
+![High Level Context Analysis Diagram](https://github.com/gcivil-nyu-org/match-a-pet/blob/develop/Context%20Diagram.png)
 
 **User Personas**
 
