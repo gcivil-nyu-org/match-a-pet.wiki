@@ -67,7 +67,8 @@ As a user, I should be able to explore the social media feed, favorite posts, fo
 
 As an administrator, I should be able to ensure that users and staff are able to log in to the website securely using their emails or desired Google/Twitter accounts.
 
-As a
+As an administrator, I should be able to have my database updated when users make changes to their login details.
+
 
 **Monitor content**
 
