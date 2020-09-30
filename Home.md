@@ -23,3 +23,32 @@ Shelter staff/volunteers are able to represent their respective organizations an
 **Administrator**
 
 The administrator will be able to curate and moderate posts uploaded to the social media feed. Users also have an additional optional step to verify their identity and administrators are responsible for reviewing the verification material and either accept or request another form of verification. This is vital as spammers and bots are a huge issue amongst social media forums/apps. It will also add an additional layer of security for the adoption staff. Administrators are also tasked with monitoring the user accounts for irrelevant/abusive and spam content. 
+
+**Epics**
+
+***
+
+**Registration**
+
+As a Shelter employee I should be able to register on the site with reference to my concerned shelter
+
+As a site visitor(user), I should be able to create an account on the website which will help me get a personalized feed and alerts
+
+**Upload Pet Profile**
+
+As a user, I should be able to upload my pet's profile, that would contain it's pictures and information, so that I can set play dates with shelter dogs
+
+As a shelter employee, I should be able to upload the shelter animal's profile who is under my care, that would contain it's pictures and information, so that it may have a better chance at adoption.
+
+**Post Pet stories**
+
+As a shelter employee, I should be able to post stories (read instagram stories) and media posts on an animal's profile who is under my care.
+
+**Notification+Action Board**
+
+As a shelter employee, I should be able to have a place where I can be notified of certain things and be able to take action on them without navigating to another page.
+
+As a shelter employee, I should be able to navigate to the concerned profile by clicking in a particular region in the notification area.
+
+
+
