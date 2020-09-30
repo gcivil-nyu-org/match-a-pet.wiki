@@ -62,3 +62,10 @@ As a user, I should be able to connect and match with other users with pets so t
 
 As a user, I should be able to explore the social media feed, favorite posts, follow shelters and other users as well as post my own social media content.
 
+**Monitor content**
+
+As an administrator, I should be able to monitor content on the social media feed to ensure that the posts are following the community standards.
+
+**Manage animal shelter & user database**
+
+As an administrator, I should be able to access the animal shelter and user database to ensure that all data is accurate and up to date. 
