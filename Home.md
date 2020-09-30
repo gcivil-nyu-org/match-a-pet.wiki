@@ -30,9 +30,9 @@ The administrator will be able to curate and moderate posts uploaded to the soci
 
 **Registration**
 
-*As a Shelter employee I should be able to register on the site with reference to my concerned shelter
+As a Shelter employee I should be able to register on the site with reference to my concerned shelter
 
-*As a site visitor(user), I should be able to create an account on the website which will help me get a personalized feed and alerts
+As a site visitor(user), I should be able to create an account on the website which will help me get a personalized feed and alerts
 
 **Upload Pet Profile**
 
