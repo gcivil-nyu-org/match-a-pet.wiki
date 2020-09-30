@@ -50,5 +50,15 @@ As a shelter employee, I should be able to have a place where I can be notified 
 
 As a shelter employee, I should be able to navigate to the concerned profile by clicking in a particular region in the notification area.
 
+**Connect with shelter staff**
 
+As a user, I should be able to communicate directly through direct messages with shelter staff after matching a pet of their shelter.
+
+**Connect with other users**
+
+As a user, I should be able to connect and match with other users with pets so that we can communicate directly through direct messages to set up play dates with our pets.
+
+**Engage in site's social media**
+
+As a user, I should be able to explore the social media feed, favorite posts, follow shelters and other users as well as post my own social media content.
 
