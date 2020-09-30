@@ -21,4 +21,5 @@ Shelter staff/volunteers are able to represent their respective organizations an
 
 
 **Administrator**
+
 The administrator will be able to curate and moderate posts uploaded to the social media feed. Users also have an additional optional step to verify their identity and administrators are responsible for reviewing the verification material and either accept or request another form of verification. This is vital as spammers and bots are a huge issue amongst social media forums/apps. It will also add an additional layer of security for the adoption staff. Administrators are also tasked with monitoring the user accounts for irrelevant/abusive and spam content. 
