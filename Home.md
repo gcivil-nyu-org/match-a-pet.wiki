@@ -1,6 +1,5 @@
 Welcome to the match-a-pet wiki!
 
-![High Level Context Analysis Diagram](High Level Context Diagram.png)
 
 Below is a link to Assignment 3 (2020-09-25), our Context Analysis diagram.
 
