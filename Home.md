@@ -1,6 +1,8 @@
 Welcome to the match-a-pet wiki!
 
-[https://github.com/gcivil-nyu-org/match-a-pet/wiki/High-Level-Context-Diagram---User-Stories](High Level Context Diagram and User Stories)
+[High Level Context Diagram and User Stories](https://github.com/gcivil-nyu-org/match-a-pet/wiki/High-Level-Context-Diagram---User-Stories)
+
+
 
 
 ![High Level Context Analysis Diagram](https://github.com/gcivil-nyu-org/match-a-pet/blob/develop/Context%20Diagram.png)
