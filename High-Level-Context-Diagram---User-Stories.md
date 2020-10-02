@@ -1,3 +1,6 @@
+![High Level Context Diagram](https://github.com/gcivil-nyu-org/match-a-pet/blob/develop/Context%20Diagram.png)
+
+
 **User Personas**
 
 **User**
