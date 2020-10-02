@@ -66,4 +66,4 @@ As an administrator, I should be able to have my database updated when users mak
 
 **Manage animal shelter & user database**
 
-As an administrator, I should be able to access the animal shelter and user database to ensure that all data is accurate, up to date and secure.********
+As an administrator, I should be able to access the animal shelter and user database to ensure that all data is accurate, up to date and secure.
